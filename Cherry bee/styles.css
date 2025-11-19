@@ -1,0 +1,308 @@
+* {
+  outline: 1px solid red; /* helps visualize which element is overflowing */
+}
+
+html,body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+}
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #FFFFFF;
+    border-radius: 60px;
+    height: 90px;
+    margin: 20px auto 76px auto;
+    color: #1B1B1B;
+    border: 1px solid #CCCCCF;
+
+}
+#nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+#navbar a {
+    text-decoration: none;
+    color: #1B1B1B;
+    margin: 0 15px;
+    font-weight: 600;
+    font-size: 32px;
+}
+
+#about {
+    color: #C92F0E;
+}
+#logo {
+    width: 270px;
+    margin-left: 0px ;
+    transform: scale(1);
+    
+}
+#button-el {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+    height: 90%;
+    gap: 20px;
+    font-size: 30px;
+    border-radius: 60px;
+    padding: 0px 60px;
+    box-shadow: 0px 4px 4px #00000029;
+    background: #C92F0E;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+#about-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #C92F0E;
+    
+}
+#about-section h1 {
+    font-size: 98px;
+    margin: 0;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+#hero-p {
+    width: 77%;
+    font-size: 33px;
+    color: #1B1B1B;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.5;
+}
+#core-values {
+    font-family: 'Inter', sans-serif;
+    margin-top: 200px;
+}
+ h2 {
+    font-size: 60px;
+    color: #1B1B1B;
+    
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 0px;
+}
+.red-text {
+    color: #C92F0E;
+}
+p {
+    font-size: px;
+}
+#core-values-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 70px;
+}
+#core-values-p {
+    font-size: 34px;
+    color: #323232;
+}
+.card {
+    background: #FF927B17;
+    border-radius: 40px;
+    border: 1px solid #FF927B ;
+    padding: 60px;
+    margin: 40px 0px 0px 0px;
+}
+.card img {
+    width: 75px;
+    height: 66px;
+}
+.card h3 {
+    margin: 80px 0 0 0;
+    font-size: 50px;
+    color: #1B1B1B;
+    font-weight: 600;
+}
+.card-p {
+    color: #323232;
+    font-size: 30px;
+}
+.success-text {
+    margin: 0px auto 0px auto;
+    text-align: center;
+    margin-top: 100px;
+    width: 75%;
+}
+.success-text p {
+    font-size: 30px;
+    width: 80%;
+    text-align: center;
+    margin: 0px auto 40px auto;
+    color: #323232;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+#success-line{
+    display: flex;
+    justify-content: center;
+    align-items: space-between;
+    gap: 80px;
+    margin: 100px 0px 0px 0px;
+    position: relative;
+}
+.line-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex: 1;
+    text-align: center;
+}
+.line-section h1 {
+    font-size: 200px;
+    margin: 0;
+    color: #4B6FA424;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    position: relative;
+    display: inline-block;  
+}
+.line-section h1::after {
+  content: "";
+  position: absolute;
+  left: 0px;              
+  right: 50%;
+  transform: translateX(-84%); 
+  bottom: -10px;         
+  width: 500px;           
+  height: 2px;            
+  background-color: #C92F0E;
+  border-radius: 2px;    
+}
+.right-line:not(:last-child) h1::before {
+  content: "";
+  position: absolute;
+  left: 50%;              
+  transform: translateX(50%); 
+  bottom: -7px;         
+  width: 100px;  ;
+  margin: 0px auto;         
+  height: 2px;            
+  background-color: #C92F0E;
+  border-radius: 2px;    
+}
+#no1::after {
+    display: none;
+}
+
+.dot {
+    background: #C92F0E;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+
+}
+.line-section h3 {
+    margin: 20px 0px 10px 0px;
+    font-weight: 700;
+    font-size: 20px;
+}
+.line-section p {
+    margin: 0 0 200px 0;
+    font-size: 24px;
+    color: #323232;
+    line-height: 1.5;
+    width: 500px;
+}
+.team-text h2 {
+    font-size: 54px;
+    color: #1B1B1B;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 0px;
+}
+.team-text {
+    text-align: center;
+}
+.team-text p {
+    font-size: 30px;
+    width: 80%;
+    text-align: center;
+    margin: 0px auto 80px auto;
+    color: #323232;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+.team-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+.team-card img {
+    grid-column: 1/ span -1;
+    width: 600px;
+    border-radius:70px;
+    margin: 0 0 80px 0;
+    padding: 0;
+}
+#contact-section {
+    max-width: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0 0 80px 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+}
+#contact-section img {
+    grid-column: 1/ span 2;
+    justify-content: start;
+    
+}
+#exposure {
+    grid-column:  -1;
+    display: flex;
+    justify-content: end;
+    gap: 120px;
+}
+#exposure h3 {
+    font-size: 40px;
+    font-weight: 600;
+}
+#useful-links ul {
+    list-style: none;
+    justify-content: left;
+    padding: 0;
+    margin: 0;
+}
+#useful-links ul li {
+    margin: 20px 0px 20px 0px;
+    text-align: left;
+    font-size: 30px;
+}
+#follow-us img{
+    padding: 0px 40px 0px 0px;
+    width: 70px;
+}
+footer {
+    text-align: center;
+    padding: 60px 0px;
+    font-size: 30px;
+    color: #767676;
+    border-top: 1px solid #BABABA;
+}
